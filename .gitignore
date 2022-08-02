@@ -1,0 +1,17 @@
+# ignore macOS cruft
+.DS_Store
+
+# compiled assets
+build/
+dist/
+target/
+
+# editor caches
+*.log
+*.tmp
+*.cache
+
+# misc
+snippets/
+AGENTS.md
+.idea/
