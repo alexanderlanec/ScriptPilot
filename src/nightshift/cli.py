@@ -1,20 +1,8 @@
 """Command-line interface for NightShift Canvas."""
 import argparse
 import textwrap
-from typing import Iterable
 
-class PromptBank:
-    """Temporary container for prompt generation data."""
-
-    def __init__(self) -> None:
-        self._prompts = [
-            "Sketch a mood inspired by a city skyline and retro synth waves.",
-            "Imagine a bot that curates midnight playlists for writers.",
-        ]
-
-    def sample(self, count: int = 1) -> Iterable[str]:
-        for prompt in self._prompts[:count]:
-            yield prompt
+from .prompt_bank import PromptBank
 
 
 def configure_parser(parser: argparse.ArgumentParser) -> None:
