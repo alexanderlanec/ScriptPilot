@@ -1,0 +1,11 @@
+[cli]
+default_prompt_count = 1
+story_mode = false
+
+[logging]
+folder = "logs"
+format = "csv"
+
+[resources]
+bookmark_file = "resources/links.md"
+focus_tags = ["personal", "learning", "web2", "web3"]
