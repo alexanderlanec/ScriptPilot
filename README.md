@@ -13,6 +13,12 @@ NightShift Canvas is an after-hours solo toolkit that sketches thematic prompts,
 3. **Resource Drawer** – quick links to inspirational playlists, code snippets, or sketches.
 4. **CLI Director** – terminal interface for pulling a prompt, recording a sprint, or reviewing history.
 
+## Project Layout
+- `src/nightshift`: CLI, prompt bank, and log keeper code that keeps the hobby feel.
+- `assets`: nightly-inspired prompt decks that mix web2 planning with a hint of web3 dreams.
+- `scripts`: small utilities, like the preview tool, that stay lightweight.
+- `tests`: placeholder checks to keep confidence high even without running anything.
+
 ## Roadmap
 - [x] sketch the concept + README
 - [ ] wire basic CLI scaffolding
